@@ -1,10 +1,10 @@
-# 🧮 Calculator
+# Calculator
 
-A terminal calculator that goes beyond basic math — with `ans` chaining, memory, full expression history, and clean integer output.
+A terminal calculator that goes beyond basic math, with `ans` chaining, memory, full expression history, and clean integer output.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Detail |
 |---|---|
@@ -12,22 +12,22 @@ A terminal calculator that goes beyond basic math — with `ans` chaining, memor
 | Unary ops | `√` (square root), `!` (factorial) |
 | `ans` keyword | Reuse the last result as input for chaining |
 | Memory | `m+` save · `mr` recall · `mc` clear |
-| History | `h` view · `cls` clear — stores full expressions (`3 + 4 = 7`) |
+| History | `h` view · `cls` clear, stores full expressions (`3 + 4 = 7`) |
 | Error handling | Divide by zero, negative sqrt, non-integer factorial |
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 python calculator.py
 ```
 
-No dependencies — stdlib only.
+No dependencies, stdlib only.
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 Enter operation: +
@@ -43,7 +43,7 @@ Enter second number: 2
 
 ---
 
-## 🎮 Commands
+## Commands
 
 | Command | Action |
 |---|---|

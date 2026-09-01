@@ -1,33 +1,33 @@
-# ✅ To-Do List
+# To-Do List
 
 A terminal task manager with priorities, due dates, search, sort, and JSON persistence.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🔴🟡🟢 **Priorities** — High / Medium / Low
-- 📅 **Due dates** with validation (`YYYY-MM-DD`)
-- 🔍 **Search** tasks by keyword
-- 🔃 **Sort** by priority, due date, or name
-- ☑️ **Toggle** done / undone (not one-way)
-- 🧹 **Clear completed** in one shot
-- 💾 Saved to `tasks.json` — survives restarts and handles special characters properly
+- **Priorities**: High / Medium / Low
+- **Due dates** with validation (`YYYY-MM-DD`)
+- **Search** tasks by keyword
+- **Sort** by priority, due date, or name
+- **Toggle** done / undone (not one-way)
+- **Clear completed** in one shot
+- Saved to `tasks.json`: survives restarts and handles special characters properly
 - `[done/total]` count in the header
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 python todo.py
 ```
 
-No dependencies — stdlib only. Tasks are saved to `tasks.json` next to the script.
+No dependencies, stdlib only. Tasks are saved to `tasks.json` next to the script.
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 📝 To-Do List  [1/3 done]

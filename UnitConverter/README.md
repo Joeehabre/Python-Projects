@@ -1,19 +1,19 @@
-# 📏 Unit Converter
+# Unit Converter
 
-Convert between length, weight, temperature, speed, and volume units — with a convert-again loop and clean output.
+Convert between length, weight, temperature, speed, and volume units, with a convert-again loop and clean output.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🔁 **Loop** — convert multiple times without restarting
+- **Loop**: convert multiple times without restarting
 - 5 categories with extensive unit support
 - Clean `:.6g` output (no trailing zeros)
 - Input validation shows valid unit list on bad input
 
 ---
 
-## 📐 Supported Units
+## Supported Units
 
 | Category | Units |
 |---|---|
@@ -25,17 +25,17 @@ Convert between length, weight, temperature, speed, and volume units — with a 
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 python UnitConv.py
 ```
 
-No dependencies — stdlib only.
+No dependencies, stdlib only.
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 📏 Unit Converter

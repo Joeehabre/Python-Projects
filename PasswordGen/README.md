@@ -1,23 +1,23 @@
-# 🔐 Password Generator
+# Password Generator
 
 Cryptographically secure password generator with real entropy scoring, batch output, and save-to-file.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎲 Uses `secrets` module (CSPRNG — not `random`)
-- 💎 **Real entropy** calculated as `length × log₂(pool size)` in bits
-- 💪 5-tier strength scale: Very Weak → Very Strong
-- ✅ **Guaranteed character requirements** — if you enable uppercase, at least one will always appear
-- 🚫 **Exclude ambiguous characters** option (`I`, `l`, `1`, `O`, `0`)
-- 🔢 **Batch mode** — generate multiple passwords at once
-- 💾 **Save to file** — appends to `passwords.txt` with a timestamp
-- 📋 Auto-copy to clipboard (requires `pyperclip`, single password only)
+- Uses `secrets` module (CSPRNG, not `random`)
+- **Real entropy** calculated as `length × log₂(pool size)` in bits
+- 5-tier strength scale: Very Weak → Very Strong
+- **Guaranteed character requirements**: if you enable uppercase, at least one will always appear
+- **Exclude ambiguous characters** option (`I`, `l`, `1`, `O`, `0`)
+- **Batch mode**: generate multiple passwords at once
+- **Save to file**: appends to `passwords.txt` with a timestamp
+- Auto-copy to clipboard (requires `pyperclip`, single password only)
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 pip install pyperclip   # optional
@@ -26,7 +26,7 @@ python PassGen.py
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 🔐 Password Generator

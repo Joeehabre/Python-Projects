@@ -4,11 +4,11 @@ A threaded terminal stopwatch (with lap times) and countdown timer (with human-r
 
 ---
 
-## ✨ Features
+## Features
 
 **Stopwatch**
-- Live `HH:MM:SS` display that updates in real-time (threaded — never freezes)
-- 🏁 Lap times — press `l` to record a lap
+- Live `HH:MM:SS` display that updates in real-time (threaded, never freezes)
+- Lap times, press `l` to record a lap
 - ⏸️ Pause / resume
 - Summary of all laps on stop
 
@@ -20,17 +20,17 @@ A threaded terminal stopwatch (with lap times) and countdown timer (with human-r
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 python Timer-Stopwatch.py
 ```
 
-No dependencies — stdlib only (`threading`, `time`).
+No dependencies, stdlib only (`threading`, `time`).
 
 ---
 
-## 💻 Commands
+## Commands
 
 **Stopwatch**
 
@@ -51,7 +51,7 @@ No dependencies — stdlib only (`threading`, `time`).
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 ⏱️  Timer & Stopwatch

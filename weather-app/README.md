@@ -1,23 +1,23 @@
-# 🌦️ Weather App
+# Weather App
 
 Real-time weather and 3-day forecast in your terminal, powered by the OpenWeatherMap API.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🌡️ Temperature + feels-like
-- 🌬️ Wind speed and direction (N / NE / E …)
-- 💧 Humidity
-- 🌅 Sunrise & sunset times
-- 📅 3-day forecast (`f <city>`)
-- 🔄 Toggle metric / imperial units (`u`)
-- 🕘 Recent city history (`h` — last 5 searches)
-- 🌈 Condition-based weather icons
+- Temperature + feels-like
+- Wind speed and direction (N / NE / E …)
+- Humidity
+- Sunrise & sunset times
+- 3-day forecast (`f <city>`)
+- Toggle metric / imperial units (`u`)
+- Recent city history (`h`: last 5 searches)
+- Condition-based weather icons
 
 ---
 
-## 🚀 Run
+## Run
 
 ```bash
 pip install requests
@@ -31,7 +31,7 @@ Get a free API key at [openweathermap.org](https://openweathermap.org/api).
 
 ---
 
-## 💻 Commands
+## Commands
 
 | Input | Action |
 |---|---|
@@ -43,7 +43,7 @@ Get a free API key at [openweathermap.org](https://openweathermap.org/api).
 
 ---
 
-## 💻 Demo
+## Demo
 
 ```
 [°C] Enter city (or command): beirut
