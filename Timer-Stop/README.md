@@ -1,4 +1,4 @@
-# ⏱️ Timer & Stopwatch
+# Timer & Stopwatch
 
 A threaded terminal stopwatch (with lap times) and countdown timer (with human-readable duration input).
 
@@ -9,7 +9,7 @@ A threaded terminal stopwatch (with lap times) and countdown timer (with human-r
 **Stopwatch**
 - Live `HH:MM:SS` display that updates in real-time (threaded, never freezes)
 - Lap times, press `l` to record a lap
-- ⏸️ Pause / resume
+- Pause / resume
 - Summary of all laps on stop
 
 **Countdown Timer**

@@ -20,7 +20,7 @@ A collection of practical Python CLI tools and games, built to be actually usefu
 | [To-Do List](./todo-list) | Task manager with priorities, due dates, search, and sort | `python todo.py` |
 | [Password Generator](./PasswordGen) | Cryptographically secure generator with entropy score and batch output | `python PassGen.py` |
 | [Unit Converter](./UnitConverter) | Converts length, weight, temperature, speed, and volume | `python UnitConv.py` |
-| [⏱️ Timer & Stopwatch](./Timer-Stop) | Threaded stopwatch with laps + countdown with human duration input | `python Timer-Stopwatch.py` |
+| [Timer & Stopwatch](./Timer-Stop) | Threaded stopwatch with laps + countdown with human duration input | `python Timer-Stopwatch.py` |
 
 ---
 
@@ -97,7 +97,7 @@ MIT, use, modify, and learn from anything here freely.
 
 **Joe Habre**
 [joehabre48@gmail.com](mailto:joehabre48@gmail.com)
-[LinkedIn](https://www.linkedin.com/in/joe-habre-228557330)
+[LinkedIn](https://www.linkedin.com/in/joe-habre/)
 [Instagram](https://www.instagram.com/joeehabre)
 
 ---
