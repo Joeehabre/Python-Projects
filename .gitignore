@@ -29,5 +29,8 @@ Thumbs.db
 .idea/
 *.swp
 
-# Claude Code local artifacts
-.claude/
+# Runtime data files
+highscore.json
+tasks.json
+passwords.txt
+
